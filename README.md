@@ -8,6 +8,6 @@ Most recently three and a half years at For Sight, a hospitality CRM company; be
 
 #### Personal projects
 
+- [**Ghost Bus**](https://github.com/kevinsudhir/GhostBus): a live map of every bus in Leeds. It spots late buses, bunched buses and ghosts: buses on the timetable that never turned up (C#, .NET 10, SignalR, PostgreSQL, React).
 - [**Bean There**](https://github.com/kevinsudhir/bean-there): a Manchester café review site, built solo (Next.js, TypeScript, Supabase). Live at [beanthere.blog](https://beanthere.blog).
-- [**Defect Detection API**](https://github.com/kevinsudhir/defect-detect-api): a containerised REST API that classifies product images, with a swappable model behind one interface (Python, FastAPI, Docker).
 - [**ParkMe**](https://github.com/kevinsudhir/ParkMe): my MSc dissertation, an Android app that predicts parking availability from IoT sensor data and lets drivers reserve spaces.
